@@ -32,6 +32,12 @@
 
 ---
 
+## Wapliss for Grok | Wapliss para Grok
+
+**English:** Connect your own WhatsApp to Grok through Wapliss, a hosted MCP service. Use Grok to find and summarize chats, and send messages or supported media with your confirmation. [Create a free Wapliss account](https://wapliss.com/?utm_source=github&utm_medium=readme&utm_campaign=wapliss-for-grok) and follow the [Grok setup guide](https://wapliss.com/en/grok).
+
+**Español:** Conecta tu propio WhatsApp con Grok mediante el servicio MCP alojado de Wapliss. Usa Grok para buscar y resumir chats, y enviar mensajes o archivos compatibles con tu confirmación. [Crea una cuenta gratuita](https://wapliss.com/?utm_source=github&utm_medium=readme&utm_campaign=wapliss-for-grok) y sigue la [guía de configuración para Grok](https://wapliss.com/en/grok).
+
 ## What is Wapliss?
 
 [Wapliss](https://wapliss.com/), by [NetDigitalTech LLC](https://netdigitaltech.com/), is a WhatsApp gateway for AI assistants. You
